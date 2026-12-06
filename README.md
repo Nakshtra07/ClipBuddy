@@ -2,7 +2,7 @@
 
 > **Automated AI-Powered Short-Form Video Repurposing & Multi-Speaker Vertical Cropping**
 
-AutoShorts 11.0 is an enterprise-grade desktop application that transforms long-form horizontal videos (podcasts, interviews, streams, YouTube videos) into high-impact, vertically framed (9:16 portrait) short-form clips with intelligent active-speaker tracking, automated silence/pacing editing, phrase-paired kinetic captions, and multi-LLM viral moment scoring.
+AutoShorts 11.0 is an enterprise-grade desktop application that transforms long-form horizontal videos (podcasts, interviews, streams, YouTube videos, and feature-length movies) into high-impact, vertically framed (9:16 portrait) short-form clips with intelligent active-speaker tracking, automated silence/pacing editing, phrase-paired kinetic captions, multimodal movie scene intelligence, and multi-LLM/VLM viral moment scoring.
 
 ---
 
@@ -28,6 +28,12 @@ AutoShorts 11.0 is an enterprise-grade desktop application that transforms long-
 - **DeepSeek & Claude Pipelines**: Multi-LLM timestamp generation with automatic fail-soft fallback.
 - **Advisory VLM**: Visual-Language Model support (NVIDIA Nemotron 3 Nano Omni) for multimodal visual scene quality assessment.
 
+### 5. Movie Intelligence Engine (Dual-Stream + Queued NVIDIA VLM)
+- **Dual-Stream Acoustic & Visual Telemetry**: Combines 2Hz kinetic curves (`RMS`, `20–80 Hz LFE` sub-bass, `spectral_flux`, shot cut density, active-canvas motion) with 5.1 center-channel (`FC`) dialogue extraction and local GPU `faster-whisper` transcription (`large-v3-turbo` / `small` offline snapshot loading with padded VAD), plus automatic end-credits exclusion (`UniversalEndCreditsDetector`).
+- **Dynamic Dialogue + Pure-Action Discovery**: Segments cohesive macro scenes while holding zero-subtitle action sequences intact, merges uncovered kinetic Hook → Escalation → Payoff arcs, and filters out logos/credits/transition filler dynamically (no static candidate count cap).
+- **Queued NVIDIA VLM Enrichment**: Extracts active-canvas-cropped JPEG keyframes per scene and processes **all** discovered candidates through bounded queue waves of `12` (`nvidia/nemotron-3-nano-omni-30b-a3b-reasoning` by default, with `nvidia/nemotron-3.5-super-vl-120b-a12b` fallback, `429` backoff, `413` frame-trim retry, and incremental disk caching) to identify characters, produce grounded titles & story descriptions, pick hero preview frames, and calibrate virality scores.
+- **Live Progress Bar & Vertical Movie Rendering**: Streams real-time stage percentages (`0%–100%`) to the desktop UI during analysis and re-analysis, displays cached preview thumbnails and storyboard keyframe strips on candidate cards, and cuts 9:16 vertical shorts with centered widescreen viewports and Gaussian blur wings.
+
 ---
 
 ## 📂 Repository Structure
@@ -45,6 +51,15 @@ AutoShorts 11.0 is an enterprise-grade desktop application that transforms long-
 │   │   └── tests/                  # Rust integration test suites
 │   ├── package.json                # Frontend dependencies and build scripts
 │   └── .env.example                # Application environment variable template
+├── movie_intelligence/             # Feature-Film Dual-Stream & NVIDIA VLM Pipeline
+│   ├── run_movie_pipeline.py       # End-to-end movie orchestrator + progress streaming
+│   ├── movie_scene_engine.py       # FFmpeg/NVDEC shot detection & 2Hz tension curve
+│   ├── dialogue_engine.py          # Center-channel extraction & local Whisper ASR
+│   ├── macro_scene_analyzer.py     # Macro-scene & pure-action kinetic arc merging
+│   ├── movie_vlm_enricher.py       # Queued NVIDIA VLM enrichment & keyframe extractor
+│   ├── universal_guardian.py       # End-credits detector, boundary snapper & closure audit
+│   ├── render_movie_candidate.py   # Vertical 9:16 movie short renderer (blur wings)
+│   └── tests/                      # Movie Intelligence pytest unit & regression suite
 ├── docs/                           # Architecture, reports, development plans & archives
 │   ├── architecture/               # System architecture & core ML research reports
 │   ├── development/                # Implementation plans and test infrastructure docs
@@ -112,8 +127,12 @@ DEEPGRAM_API_KEY=your_deepgram_api_key_here
 LLM_PROVIDER=deepseek
 DEEPSEEK_API_KEY=your_deepseek_api_key_here
 
-# Optional: NVIDIA NIM API Key (For REZE DiffusionGemma & Nemotron VLM)
+# Optional: NVIDIA NIM API Key (For REZE, Nemotron VLM, & Movie Intelligence VLM)
 NVIDIA_API_KEY=your_nvidia_api_key_here
+# Optional Movie Intelligence overrides:
+# AUTOSHORTS_MOVIE_VLM_MODEL=nvidia/nemotron-3-nano-omni-30b-a3b-reasoning
+# AUTOSHORTS_MOVIE_VLM_BATCH_SIZE=12
+# AUTOSHORTS_MOVIE_WHISPER_MODEL=large-v3-turbo
 ```
 
 ### 3. Set Up Python Environment
@@ -168,6 +187,7 @@ cargo test --test t7_prosody_suite -j 2
 ### Python DSP & Intelligence Test Suite
 ```bash
 # From the root directory with .venv activated:
+python -m pytest movie_intelligence/tests -q
 python -m unittest discover -s tests -p "test_*.py"
 
 # Or run individual suites directly:
