@@ -1,0 +1,1562 @@
+{
+  "1304.2_1362.7_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Iron Man's Fall and Tony Stark's Panic",
+    "description": "A red and gold armored figure crashes violently into a grassy park area, kicking up dust and debris. The scene cuts to a man in a dark coat bending over in distress, followed by a close-up of a bearded man's terrified face inside a dark, confined space.",
+    "hook": "Iron Man crashes while Tony Stark panics inside his suit.",
+    "category": "Visceral Action",
+    "characters": [
+      "Iron Man",
+      "Tony Stark",
+      "Bruce Banner"
+    ],
+    "hero_frame_index": 4,
+    "visual_hook_score": 90,
+    "narrative_clarity_score": 85,
+    "stakes_score": 92,
+    "payoff_score": 88,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "2489.5_2597.2_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thanos Confronts Avengers in Ruined Wakanda",
+    "description": "Thanos stands imposingly in golden armor amidst the smoldering ruins of Wakanda, his expression stern as he faces off against Captain America, whose determined gaze locks onto the Mad Titan. The scene captures the peak of the film's conflict, with the fate of the universe hanging in the balance as the heroes make their final stand.",
+    "hook": "Thanos stares down Captain America in the ruins of Wakanda.",
+    "category": "Visceral Action",
+    "characters": [
+      "Thanos",
+      "Captain America"
+    ],
+    "hero_frame_index": 4,
+    "visual_hook_score": 90,
+    "narrative_clarity_score": 85,
+    "stakes_score": 92,
+    "payoff_score": 88,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "1362.0_1404.2_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Doctor Strange Deflects Thanos' Attack in Park",
+    "description": "Doctor Strange stands in a park as Thanos charges with a weapon, then uses magic to deflect the attack, sending debris flying and creating a chaotic scene with a damaged yellow taxi.",
+    "hook": "Deflecting Thanos' attack with magic in a park",
+    "category": "Visceral Action",
+    "characters": [
+      "Doctor Strange",
+      "Thanos"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 85,
+    "narrative_clarity_score": 82,
+    "stakes_score": 88,
+    "payoff_score": 86,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "1481.1_1510.4_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Strange and Wong prepare for mystical confrontation",
+    "description": "Doctor Strange and Wong stand ready in a misty outdoor setting, with Strange holding a glowing artifact while Wong assumes a defensive martial arts stance. The scene builds tension as they brace for an incoming threat, culminating in a sudden cut to a rocket launching into the sky.",
+    "hook": "Strange and Wong ready their magic for an imminent battle",
+    "category": "Visceral Action",
+    "characters": [
+      "Doctor Strange",
+      "Wong"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 85,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "1510.4_1560.3_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Spider-Man and Iron Man Cling to Crumbling Skyscraper",
+    "description": "Spider-Man and Iron Man desperately cling to the side of a skyscraper high above New York City as the structure begins to disintegrate. The scene captures their struggle against gravity and the impending fall, highlighting the immense stakes of their situation.",
+    "hook": "Pete you gotta let go, I'm gonna catch you",
+    "category": "Visceral Action",
+    "characters": [
+      "Spider-Man",
+      "Iron Man"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "3202.3_3252.9_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Star-Lord's Bubble Gun Surprise in Burning Ruins",
+    "description": "Star-Lord fires a bubble-blowing weapon at Gamora amidst a chaotic, fire-ravaged industrial setting. The scene juxtaposes absurd humor with high-stakes destruction, highlighting the characters' resilience and the film's blend of action and comedy.",
+    "hook": "Bubbles fly from a weapon as Gamora stares in disbelief during a fiery battle.",
+    "category": "Visceral Action",
+    "characters": [
+      "Star-Lord",
+      "Gamora"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 85,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "1120.7_1228.8_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Doctor Strange Confronts Thanos in Destroyed City",
+    "description": "Doctor Strange stands defiantly in a war-torn street, conjuring glowing orange magical shields as a massive armored figure looms behind him. The scene captures the immediate threat of an overwhelming enemy amidst urban destruction, with debris and fire highlighting the high stakes of the confrontation.",
+    "hook": "What's the matter with you kids you've never seen a spaceship before?",
+    "category": "Visceral Action",
+    "characters": [
+      "Doctor Strange",
+      "Thanos",
+      "Star-Lord"
+    ],
+    "hero_frame_index": 4,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "6960.5_7037.7_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "War Machine's Final Stand Against Thanos",
+    "description": "War Machine, battered and grounded, fights desperately against Thanos's immense strength in a desolate battlefield. The scene captures the brutal physical toll of the conflict as the hero struggles against overwhelming odds, culminating in a moment of desperate defiance.",
+    "hook": "no oh no you don't this isn't gonna be like new york pal",
+    "category": "Visceral Action",
+    "characters": [
+      "War Machine",
+      "Thanos"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 85,
+    "narrative_clarity_score": 82,
+    "stakes_score": 88,
+    "payoff_score": 86,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "7035.8_7078.6_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Vision's Final Moments with Hulk",
+    "description": "Vision lies wounded on the forest floor, his face contorted in pain as he speaks to Hulk, who is off-screen. The scene captures the tragic climax of their confrontation, with Vision's metallic body showing visible damage and his expression conveying vulnerability.",
+    "hook": "Hulk we got a lot to figure out pal i thought you were a formidable machine but you're dying like any man",
+    "category": "Visceral Action",
+    "characters": [
+      "Vision",
+      "Hulk"
+    ],
+    "hero_frame_index": 4,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "1404.2_1481.1_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Doctor Strange Confronts Mysterio Amidst City Chaos",
+    "description": "Doctor Strange stands defiantly in front of a police car, casting green energy spells with both hands, while Mysterio manipulates the environment in a war-torn city street with burning vehicles and debris.",
+    "hook": "Strange's green magic clashes with Mysterio's illusions in a fiery street battle.",
+    "category": "Visceral Action",
+    "characters": [
+      "Doctor Strange",
+      "Mysterio"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "6502.2_6605.2_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thanos Unleashes Power Amidst Battle Chaos",
+    "description": "Thanos roars while activating the Infinity Gauntlet, his fist glowing with purple energy as Doctor Strange casts a fiery spell and Spider-Man leaps through the air in a desperate attack. The scene culminates with Thanos raising his hand, channeling immense power against a backdrop of destruction and ancient structures.",
+    "hook": "Thanos unleashes purple energy while Doctor Strange and Spider-Man fight back in a chaotic battle.",
+    "category": "Visceral Action",
+    "characters": [
+      "Thanos",
+      "Doctor Strange",
+      "Spider-Man"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 85,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "7750.0_7819.2_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Scarlet Witch's Grief Meets Thanos' Snap",
+    "description": "Scarlet Witch kneels in anguish as Thanos activates the Infinity Gauntlet, unleashing a blinding explosion of energy. The camera cuts to Thanos roaring in triumph, then holding the completed gauntlet with all stones glowing, signifying the culmination of his genocidal mission.",
+    "hook": "Wanda's despair ignites the universe's destruction.",
+    "category": "Visceral Action",
+    "characters": [
+      "Scarlet Witch",
+      "Thanos"
+    ],
+    "hero_frame_index": 4,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "3103.8_3178.0_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thanos Confronts Gamora Amidst Burning Ruins",
+    "description": "Thanos stands menacingly with the Infinity Gauntlet while Gamora looks up at him in shock and fear, surrounded by the fiery wreckage of a battle. The scene captures a tense standoff where Gamora's fate hangs in the balance as Thanos prepares to deliver his final words.",
+    "hook": "Thanos threatens to kill Peter's chin while holding Gamora hostage in a burning battlefield.",
+    "category": "Visceral Action",
+    "characters": [
+      "Thanos",
+      "Gamora"
+    ],
+    "hero_frame_index": 4,
+    "visual_hook_score": 89,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "7819.2_7869.2_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thor Confronts Thanos in Forest",
+    "description": "Thor stands over a kneeling Thanos in a sunlit forest clearing, gripping the Titan's head with intense focus. The camera cuts to extreme close-ups of Thanos's face contorting in pain and rage as Thor delivers a visceral blow, culminating in a raw scream of agony.",
+    "hook": "Thor holds Thanos's head, delivering a brutal blow in the forest.",
+    "category": "Visceral Action",
+    "characters": [
+      "Thor",
+      "Thanos"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 85,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "6896.3_6960.5_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Okoye confronts battlefield chaos amid battle",
+    "description": "Okoye stands resolute against a backdrop of stormy skies and distant combat, her expression shifting from concern to fierce determination as she surveys the war-torn landscape. The scene cuts to Shuri urgently manipulating holographic technology, followed by a violent impact in a high-tech chamber, and finally a massive battle where a warrior battles alien creatures while Black Widow observes the devastation.",
+    "hook": "Okoye's determined gaze meets the chaos of war-torn landscape",
+    "category": "Visceral Action",
+    "characters": [
+      "Okoye",
+      "Shuri",
+      "Black Widow"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "5969.9_6056.2_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Wakandan Forces Prepare for Final Battle",
+    "description": "The scene opens with a close-up of a menacing alien antagonist, followed by a soldier aiming a heavy weapon, a massive explosion engulfing the battlefield, and Black Panther leading his army with urgent determination. The visuals depict a desperate, large-scale conflict where the heroes must defend Vision and hold the line against overwhelming odds.",
+    "hook": "Open northwest section 17 requesting confirmation my king",
+    "category": "Visceral Action",
+    "characters": [
+      "Outrider",
+      "Winter Soldier",
+      "Black Panther",
+      "Captain America",
+      "Black Widow",
+      "Iron Man"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 85,
+    "narrative_clarity_score": 82,
+    "stakes_score": 88,
+    "payoff_score": 86,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "7078.6_7235.6_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Doctor Strange vs Thanos: The Final Stand",
+    "description": "Doctor Strange, bloodied and desperate, grapples with Thanos in a desolate landscape, desperately trying to hold off the Mad Titan while wielding the Time Stone. The scene captures the raw desperation of Earth's mightiest heroes as they face inevitable defeat, with Strange's final plea highlighting the futility of their struggle against overwhelming power.",
+    "hook": "That's really gross, I thought I told you to go!",
+    "category": "Visceral Action",
+    "characters": [
+      "Doctor Strange",
+      "Thanos"
+    ],
+    "hero_frame_index": 4,
+    "visual_hook_score": 90,
+    "narrative_clarity_score": 85,
+    "stakes_score": 92,
+    "payoff_score": 88,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "1227.8_1305.1_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Iron Man and Doctor Strange Confront Thanos in NYC",
+    "description": "Iron Man stands ready as Doctor Strange casts orange magical shields against an unseen threat in a chaotic, smoke-filled New York street. The scene escalates with Iron Man flying into action while Doctor Strange and Wong prepare defensive spells, culminating in a high-speed aerial pursuit.",
+    "hook": "Iron Man flies toward Thanos as Doctor Strange casts magic shields",
+    "category": "Visceral Action",
+    "characters": [
+      "Iron Man",
+      "Doctor Strange",
+      "Wong",
+      "Thanos"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 85,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "5767.0_5871.2_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thor's Lightning Strike on Thanos",
+    "description": "Thor channels lightning through Stormbreaker, striking Thanos directly in the chest as the Titan's forces advance through the burning forest. The scene culminates with Thor's defiant stance against overwhelming odds, showcasing his godly power and unwavering resolve.",
+    "hook": "I'm for it too",
+    "category": "Visceral Action",
+    "characters": [
+      "Thor",
+      "Thanos",
+      "Captain America",
+      "Black Panther"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 90,
+    "narrative_clarity_score": 85,
+    "stakes_score": 92,
+    "payoff_score": 89,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "5681.2_5732.1_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thor and Rocket Attempt to Move the Ring",
+    "description": "Thor struggles to pull a massive rope while Rocket Raccoon, in his spaceship, yells instructions about using a fire to move the ring. The scene depicts a desperate physical effort to overcome an immense obstacle in a dark, debris-filled environment.",
+    "hook": "Leave it to me, buddy! You're in space, all you got is a rope and a fire!",
+    "category": "Visceral Action",
+    "characters": [
+      "Thor",
+      "Rocket Raccoon"
+    ],
+    "hero_frame_index": 1,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "4710.1_4755.8_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Doctor Strange and Iron Man Confront After Battle",
+    "description": "Amidst the wreckage of a devastated battlefield, Doctor Strange and Iron Man stand together, assessing the aftermath of a fierce conflict. Their tense exchange hints at unresolved danger as they prepare for what's coming next.",
+    "hook": "that was close i owe you one let me just say if aliens wind up implanting eggs in my chest or something and i eat one of you i'm sorry",
+    "category": "Visceral Action",
+    "characters": [
+      "Doctor Strange",
+      "Iron Man"
+    ],
+    "hero_frame_index": 4,
+    "visual_hook_score": 85,
+    "narrative_clarity_score": 82,
+    "stakes_score": 88,
+    "payoff_score": 86,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "6605.2_6629.6_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thanos Confronts Spider-Man in Ruined Landscape",
+    "description": "Thanos unleashes a powerful red energy blast from his gauntlet, striking Spider-Man who is thrown backward through the air amidst the ruins of a battlefield. The camera follows the trajectory of the attack as Spider-Man is propelled across the devastated terrain, highlighting the sheer power of the villain.",
+    "hook": "Thanos fires a devastating red beam at Spider-Man in a ruined battlefield.",
+    "category": "Visceral Action",
+    "characters": [
+      "Thanos",
+      "Spider-Man"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 85,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "5631.3_5656.9_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Dome Explosion Amidst Incoming Meteor Shower",
+    "description": "A massive explosion erupts against a transparent dome protecting a sprawling city, while fiery meteors streak through the sky toward the structure. The scene captures the immediate threat of an overwhelming assault on the shielded metropolis.",
+    "hook": "i love this place yeah don't start celebrating yet guys we got more incoming outside the dome",
+    "category": "Visceral Action",
+    "characters": [
+      "Thor",
+      "Hulk"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "5871.2_5971.6_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Wakandan Warriors Confront Thanos' Lie",
+    "description": "The scene opens with a menacing figure in dark armor and horns, followed by shots of Captain America, Black Panther, Okoye, and Black Widow standing resolutely with their army. The characters deliver a defiant speech rejecting Thanos' claims, establishing a tense standoff before the impending battle.",
+    "hook": "They're killing themselves",
+    "category": "Visceral Action",
+    "characters": [
+      "Hela",
+      "Captain America",
+      "Black Panther",
+      "Okoye",
+      "Black Widow"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "6325.1_6368.0_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thor summons lightning to strike Thanos",
+    "description": "Thor channels immense blue energy through Stormbreaker, creating a massive lightning bolt that engulfs the battlefield. The scene cuts to Thanos standing resolute as the energy strikes, highlighting the epic scale of the confrontation. This moment represents the Avengers' last major offensive push against the Mad Titan.",
+    "hook": "Thor unleashes a devastating lightning strike on Thanos during the final battle.",
+    "category": "Visceral Action",
+    "characters": [
+      "Thor",
+      "Thanos"
+    ],
+    "hero_frame_index": 2,
+    "visual_hook_score": 90,
+    "narrative_clarity_score": 85,
+    "stakes_score": 92,
+    "payoff_score": 88,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "1559.8_1614.1_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Iron Man's Final Stand Against Thanos",
+    "description": "Iron Man is seen floating in space near a damaged spacecraft, tethered to it as he faces an imminent threat. The scene cuts to him inside a dark, industrial setting, looking concerned while wearing his red and gold armor, before showing him being pulled away from the ship by a beam of light.",
+    "hook": "boss incoming call from miss potts tony oh my god are you all right what's going on",
+    "category": "Visceral Action",
+    "characters": [
+      "Iron Man",
+      "Miss Potts"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 90,
+    "narrative_clarity_score": 85,
+    "stakes_score": 92,
+    "payoff_score": 88,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "5730.6_5767.0_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Rocket's Desperate Pursuit of the Infinity Stone",
+    "description": "Rocket Raccoon is intensely focused inside a spacecraft cockpit, gripping controls as he navigates a high-stakes chase. The scene cuts to a massive, dark structure being violently shattered by a powerful energy blast, followed by a colossal explosion engulfing the wreckage. A brief glimpse shows Rocket and another character in a perilous, dark environment, highlighting the immediate danger.",
+    "hook": "Rocket races through space as a massive structure explodes behind him.",
+    "category": "Visceral Action",
+    "characters": [
+      "Rocket Raccoon",
+      "Thanos"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "6819.9_6896.3_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Captain America Leads Battle Against Alien Horde",
+    "description": "Captain America stands resolute in the foreground as a massive alien army charges across a dusty field, with towering blue energy structures erupting in the background. The scene captures the overwhelming scale of the conflict as heroes prepare to defend Earth from Thanos' forces.",
+    "hook": "Steve Rogers: 'I'm doing it' - Focus fire on the left flank",
+    "category": "Visceral Action",
+    "characters": [
+      "Captain America",
+      "Thor",
+      "Hulk",
+      "Black Widow",
+      "War Machine",
+      "Ant-Man",
+      "Spider-Man",
+      "Doctor Strange",
+      "Wanda Maximoff",
+      "Vision",
+      "Iron Man",
+      "Thanos",
+      "Outriders"
+    ],
+    "hero_frame_index": 1,
+    "visual_hook_score": 90,
+    "narrative_clarity_score": 85,
+    "stakes_score": 92,
+    "payoff_score": 88,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "6053.1_6125.5_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Black Panther Leads Charge Against Outriders",
+    "description": "T'Challa and his Dora Milaje charge across a grassy plain toward an advancing army of Outriders. The scene cuts to intense combat where warriors clash with energy weapons and vibranium blades, culminating in a powerful strike that sends an enemy flying through the air.",
+    "hook": "T'Challa shouts 'Wakanda Forever' as his army charges into battle.",
+    "category": "Visceral Action",
+    "characters": [
+      "T'Challa",
+      "Okoye",
+      "Dora Milaje",
+      "Outriders"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "4627.0_4712.4_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Titan Escape Plan with Mantis and Nebula",
+    "description": "Mantis and Nebula execute a high-stakes escape plan on Titan, with Mantis guiding Nebula through the vehicle's controls while Thanos looms in the background. The scene builds tension through precise physical coordination and the threat of immediate confrontation.",
+    "hook": "Mantis and Nebula prepare for a critical maneuver under Thanos' watchful eye.",
+    "category": "Visceral Action",
+    "characters": [
+      "Mantis",
+      "Nebula",
+      "Thanos"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "7432.0_7508.1_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Scarlet Witch Confronts Vision in Battle",
+    "description": "Scarlet Witch stands in a grassy field with Vision lying injured nearby, her hand glowing with red energy as she prepares to strike. The scene captures a moment of intense conflict where Wanda's powers clash with the Mind Stone's influence on Vision, set against a backdrop of distant Wakandan structures.",
+    "hook": "Scarlet Witch's red energy pulses as she faces Vision in a tense standoff.",
+    "category": "Visceral Action",
+    "characters": [
+      "Scarlet Witch",
+      "Vision"
+    ],
+    "hero_frame_index": 5,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "4946.9_5017.3_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Star-Lord and Iron Man Debate Dance-Off Strategy",
+    "description": "In a war-torn landscape, Star-Lord attempts to rally Iron Man and the team with a risky plan involving a dance-off to distract Thanos, while Iron Man remains skeptical and focused on the immediate threat.",
+    "hook": "Star-Lord suggests a dance-off to save the universe, calling it 'plucky'",
+    "category": "Conversational",
+    "characters": [
+      "Star-Lord",
+      "Iron Man",
+      "Spider-Man",
+      "Drax",
+      "Mantis"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 85,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "1734.5_1780.8_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Guardians Tending Wounded Rocket Amid Battle",
+    "description": "Inside a spaceship cockpit, Rocket Raccoon peers anxiously from behind machinery as explosions erupt outside. The scene cuts to Gamora monitoring systems while Star-Lord, Drax, and Mantis gather around a wounded Rocket on a medical table, showing intense concern and urgency.",
+    "hook": "ever since you got a little sap you're a total d-hole now keep it up and i'm gonna smash that thing to pieces",
+    "category": "Visceral Action",
+    "characters": [
+      "Rocket Raccoon",
+      "Gamora",
+      "Star-Lord",
+      "Drax",
+      "Mantis"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "3524.8_3573.6_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Wakandan Warriors Confront T'Challa's Adversary",
+    "description": "T'Challa stands with Dora Milaje warriors in a grassy field as a disheveled man with long hair appears, creating tension between the royal guard and the outsider. The scene builds suspense as the warriors prepare for conflict while the man looks downcast, hinting at a complex backstory.",
+    "hook": "T'Challa and Dora Milaje face a mysterious, weary man in a tense standoff.",
+    "category": "Visceral Action",
+    "characters": [
+      "T'Challa",
+      "Okoye",
+      "Dora Milaje",
+      "M'Baku"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "387.4_443.5_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thanos Demands Infinity Stones from Corvus Glaive",
+    "description": "Corvus Glaive presents the Mind Stone to Thanos in a dimly lit, debris-strewn chamber, his expression one of reverence and urgency as he bows before the Mad Titan. Thanos examines the glowing blue gem in his palm, his face stern and focused, establishing the high stakes of the mission to collect all six Infinity Stones.",
+    "hook": "Corvus Glaive bows before Thanos, presenting the Mind Stone with reverence.",
+    "category": "Visceral Action",
+    "characters": [
+      "Corvus Glaive",
+      "Thanos"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "6473.1_6506.8_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thanos Unleashes Snap Amidst Cosmic Ruin",
+    "description": "Thanos stands amidst the wreckage of a battlefield, his expression shifting from grim resolve to a terrifying, triumphant roar as he activates the Infinity Gauntlet. The scene cuts to Doctor Strange conjuring magical shields before an aerial view of a city being consumed by a massive, fiery energy wave, culminating in Thanos's explosive release of power.",
+    "hook": "Finally rest and watch the sunrise on a grateful universe",
+    "category": "Visceral Action",
+    "characters": [
+      "Thanos",
+      "Doctor Strange"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "759.8_800.1_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Strange and Stark Confrontation in Park",
+    "description": "Doctor Strange appears with magical energy flaring behind him, confronting Tony Stark and Pepper Potts in a park setting. Tony reacts with shock and concern as Strange urgently requests his assistance, establishing immediate tension and high stakes.",
+    "hook": "Fate of the universe is at stake",
+    "category": "Visceral Action",
+    "characters": [
+      "Doctor Strange",
+      "Tony Stark",
+      "Pepper Potts"
+    ],
+    "hero_frame_index": 4,
+    "visual_hook_score": 90,
+    "narrative_clarity_score": 85,
+    "stakes_score": 92,
+    "payoff_score": 88,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "2142.6_2264.2_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Stark and Wanda's Emotional Farewell in Scotland",
+    "description": "On a rainy Scottish street at night, Vision and Wanda share a tense, intimate conversation about the Mind Stone and their uncertain future. The scene captures their emotional conflict as they discuss promises made and the weight of their responsibilities.",
+    "hook": "What does the stone say? I don't know, it's something I must feel.",
+    "category": "Emotional Climax",
+    "characters": [
+      "Vision",
+      "Wanda Maximoff"
+    ],
+    "hero_frame_index": 2,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "6629.6_6816.1_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Star-Lord Confronts Thanos Over Gamora's Fate",
+    "description": "Star-Lord aggressively grabs Thanos's face, demanding answers about Gamora's whereabouts while Thanos appears physically and emotionally shattered. The scene escalates from personal confrontation to cosmic stakes as the Infinity Gauntlet glows ominously above them.",
+    "hook": "Tell me you didn't do it",
+    "category": "Visceral Action",
+    "characters": [
+      "Thanos",
+      "Star-Lord"
+    ],
+    "hero_frame_index": 2,
+    "visual_hook_score": 90,
+    "narrative_clarity_score": 85,
+    "stakes_score": 92,
+    "payoff_score": 88,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "2661.1_2757.1_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Gamora and Star-Lord Negotiate with Thanos' Grenades",
+    "description": "In a dimly lit, futuristic corridor, Gamora and Star-Lord engage in a tense conversation about grenades intended for Thanos. The scene reveals Gamora's conflicted expression as she considers the dire stakes of their mission and the potential sacrifice required.",
+    "hook": "Gamora asks Star-Lord to promise what he knows if Thanos gets her, risking the entire universe.",
+    "category": "Dramatic Confrontation",
+    "characters": [
+      "Gamora",
+      "Star-Lord"
+    ],
+    "hero_frame_index": 2,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "4237.9_4395.6_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thor's Emotional Breakdown Before Final Battle",
+    "description": "Thor stands in a dimly lit spaceship corridor, visibly distressed and tearful as he reflects on past losses and his impending confrontation with Thanos. The camera focuses on his anguished expression, highlighting his vulnerability and the weight of his responsibilities as a leader and warrior.",
+    "hook": "Thor's tearful confession reveals his inner turmoil before facing Thanos.",
+    "category": "Emotional Climax",
+    "characters": [
+      "Thor",
+      "Rocket Raccoon",
+      "Nebula",
+      "Thanos"
+    ],
+    "hero_frame_index": 2,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "5464.6_5605.4_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "T'Challa and Shuri Prepare for Battle",
+    "description": "T'Challa stands with his sister Shuri as she activates a holographic display, while Okoye and other Dora Milaje warriors stand ready in the background. The scene establishes the Wakandan leadership preparing for an imminent conflict, with T'Challa's focused expression showing his determination to protect his nation.",
+    "hook": "T'Challa's serious expression as Shuri activates the hologram",
+    "category": "Visceral Action",
+    "characters": [
+      "T'Challa",
+      "Shuri",
+      "Okoye"
+    ],
+    "hero_frame_index": 5,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "4754.6_4937.4_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Star-Lord Threatens Spider-Man Amid Ruins",
+    "description": "Star-Lord holds Spider-Man hostage with a weapon while demanding Gamora's location in a smoky, debris-filled environment. The tension escalates as he threatens to kill Spider-Man, revealing his desperation and the high stakes of the confrontation.",
+    "hook": "Stay down, blanket of death, everybody stay where you are.",
+    "category": "Visceral Action",
+    "characters": [
+      "Star-Lord",
+      "Spider-Man"
+    ],
+    "hero_frame_index": 1,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "791.6_950.3_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Doctor Strange Confronts Tony Stark",
+    "description": "Doctor Strange stands resolutely in a dimly lit, debris-strewn room while Tony Stark leans against a staircase railing, listening intently. The scene captures a tense standoff where Strange explains the dire stakes of Thanos's quest for the Infinity Stones, emphasizing the irreversible oath to protect the Time Stone.",
+    "hook": "Thanos is a plague Tony he invades planets he takes what he wants",
+    "category": "Dramatic Confrontation",
+    "characters": [
+      "Doctor Strange",
+      "Tony Stark"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "5656.9_5681.2_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Avengers prepare for final battle against Thanos",
+    "description": "The Avengers stand in a high-tech command center, silhouetted against a massive window overlooking a chaotic battlefield with explosions and energy blasts. Characters including Black Widow, Okoye, and Captain America are visible, assessing the situation and preparing for the imminent threat.",
+    "hook": "Avengers gather as Thanos's army approaches in a massive battle scene",
+    "category": "Visceral Action",
+    "characters": [
+      "Black Widow",
+      "Okoye",
+      "Captain America",
+      "Black Panther",
+      "Wanda Maximoff",
+      "Vision",
+      "Hawkeye",
+      "War Machine",
+      "Ant-Man",
+      "Spider-Man",
+      "Doctor Strange",
+      "Scarlet Witch",
+      "Star-Lord",
+      "Gamora",
+      "Drax",
+      "Mantis",
+      "Nebula",
+      "Rocket Raccoon",
+      "Groot",
+      "Thanos"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 90,
+    "narrative_clarity_score": 85,
+    "stakes_score": 92,
+    "payoff_score": 88,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "468.3_517.9_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thanos Confronts Loki with Knife",
+    "description": "Thanos stands over a subdued Loki in a fiery, war-torn environment, holding a knife to his throat while Loki looks up in shock and defiance. The scene captures a moment of high tension where Thanos asserts dominance over the God of Mischief, escalating the conflict before the snap.",
+    "hook": "Thanos holds a knife to Loki's throat in a fiery battlefield.",
+    "category": "Visceral Action",
+    "characters": [
+      "Thanos",
+      "Loki"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "6146.0_6326.0_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Groot and Rocket Prepare for Final Stand",
+    "description": "Groot stands resolutely in a war-torn industrial setting, holding a weapon as explosions erupt behind him, signaling the start of a desperate battle. The scene cuts to a chaotic aerial view of warriors charging through a muddy trench under heavy fire, emphasizing the overwhelming scale of the conflict.",
+    "hook": "Take it to Mars dead — Groot readies for war as explosions light the battlefield.",
+    "category": "Visceral Action",
+    "characters": [
+      "Groot",
+      "Rocket Raccoon",
+      "Warriors"
+    ],
+    "hero_frame_index": 2,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "4392.5_4456.5_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Rocket's Eye Heist Revealed in Tense Space Dialogue",
+    "description": "Rocket Raccoon confronts Thor and Groot inside a spaceship, revealing he stole an eye from a contractia for a hundred credits. The scene builds tension as Rocket questions the functionality of the eye while the others listen in a dimly lit, high-tech environment.",
+    "hook": "me personally i can lose more if fate does want you to kill that crap sack",
+    "category": "Conversational",
+    "characters": [
+      "Rocket Raccoon",
+      "Thor",
+      "Groot"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 85,
+    "narrative_clarity_score": 82,
+    "stakes_score": 88,
+    "payoff_score": 86,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "1764.3_1881.7_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thor's Wake-Up Call and Gamora's Revelation",
+    "description": "Thor lies injured amidst debris while Star-Lord and Gamora confront him in a tense exchange. The scene shifts to Thor's determined expression as he processes the gravity of Thanos's threat and Gamora's shocking revelation about her father.",
+    "hook": "Thor's intense stare reveals the weight of his loss and the looming threat of Thanos.",
+    "category": "Dramatic Confrontation",
+    "characters": [
+      "Thor",
+      "Star-Lord",
+      "Gamora"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "7235.6_7425.7_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thanos Grabs Iron Man's Arm",
+    "description": "Thanos overpowers Iron Man in a brutal close-quarters struggle, his immense strength overwhelming Tony Stark's damaged armor as debris flies in the chaotic battlefield backdrop.",
+    "hook": "Thanos holds Iron Man by the arm, threatening to crush him.",
+    "category": "Visceral Action",
+    "characters": [
+      "Thanos",
+      "Iron Man"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 85,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "4212.6_4237.9_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Nebula's Desperate Flight Against Thanos",
+    "description": "Nebula, a cybernetic warrior, is violently propelled backward through a torrential downpour, her body straining against an unseen force. She faces off against Thanos, whose Infinity Gauntlet glows with purple and blue energy, as she struggles to maintain her position in the chaotic, rain-soaked environment.",
+    "hook": "Nebula screams in agony as Thanos's gauntlet blasts her through the rain.",
+    "category": "Visceral Action",
+    "characters": [
+      "Nebula",
+      "Thanos"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 85,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "1614.1_1743.4_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Guardians prepare for dangerous space mission",
+    "description": "The scene opens with debris from a crash on a desolate surface, then cuts to the Guardians of the Galaxy inside their ship as they discuss a distress signal. Gamora and Star-Lord are shown in the cockpit, with Rocket Raccoon visible, as they prepare for a risky mission in space.",
+    "hook": "Why are we doing this again? Because we're nice.",
+    "category": "Visceral Action",
+    "characters": [
+      "Gamora",
+      "Star-Lord",
+      "Rocket Raccoon",
+      "Groot"
+    ],
+    "hero_frame_index": 4,
+    "visual_hook_score": 85,
+    "narrative_clarity_score": 82,
+    "stakes_score": 88,
+    "payoff_score": 86,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "926.3_1116.4_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Iron Man and Doctor Strange Confront Vision's Whereabouts",
+    "description": "Iron Man and Doctor Strange stand in a grand, dimly lit hall with a staircase, urgently discussing Vision's location and status. The scene cuts to Tony Stark alone in a study, then to him protecting a woman on a city street, highlighting the high stakes of their search.",
+    "hook": "We're toast broke up like a band like the beatles",
+    "category": "Visceral Action",
+    "characters": [
+      "Iron Man",
+      "Doctor Strange",
+      "Vision"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 85,
+    "narrative_clarity_score": 82,
+    "stakes_score": 88,
+    "payoff_score": 86,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "2785.7_2947.9_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Drax confronts Star-Lord over Reality Stone",
+    "description": "Drax stands shirtless with red tattoos, holding a glowing yellow object while Star-Lord watches intently in a dimly lit spaceship corridor. The tension escalates as they argue about the Reality Stone's location and Drax's deception regarding its true nature.",
+    "hook": "Dude how long have you been standing there an hour",
+    "category": "Dramatic Confrontation",
+    "characters": [
+      "Drax",
+      "Star-Lord"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "2947.9_3103.8_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thanos Confronts Mantis Amidst Battlefield Chaos",
+    "description": "Thanos stands menacingly over Mantis in a smoky, war-torn environment, his expression stern as he grips her shoulder. The fiery backdrop and his dominant posture emphasize the high stakes of their tense exchange.",
+    "hook": "Thanos looms over Mantis in a smoky battlefield, demanding a serious discussion.",
+    "category": "Dramatic Confrontation",
+    "characters": [
+      "Thanos",
+      "Mantis"
+    ],
+    "hero_frame_index": 4,
+    "visual_hook_score": 87,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 85,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "5413.4_5464.6_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thanos Confronts the Infinity Stones",
+    "description": "Thanos stands amidst dark, rocky terrain, his expression shifting from grim determination to shock as he examines his Infinity Gauntlet. The scene builds tension through his physical reaction to the stones' power, culminating in a moment of stunned realization.",
+    "hook": "Thanos' face contorts in shock as he sees the Infinity Stones' power.",
+    "category": "Visceral Action",
+    "characters": [
+      "Thanos"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "7530.5_7710.5_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Hulk Smashes Thanos' Stone Amidst Desperate Plea",
+    "description": "Thanos attempts to crush the Mind Stone from Vision's forehead with the Infinity Gauntlet, causing the stone to shatter in a burst of golden light. Black Widow pleads desperately for Hulk to destroy the stone before Thanos completes his gauntlet, knowing the universe's fate hangs in the balance.",
+    "hook": "Hulk smashes the stone as Black Widow begs him to save half the universe",
+    "category": "Visceral Action",
+    "characters": [
+      "Thanos",
+      "Black Widow",
+      "Hulk",
+      "Vision"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 90,
+    "narrative_clarity_score": 85,
+    "stakes_score": 92,
+    "payoff_score": 88,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "155.5_335.5_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Loki Confronts Thanos with Tesseract",
+    "description": "Loki stands defiantly before the towering Thanos, holding the glowing blue Tesseract in his hand while a captive kneels nearby. The scene captures the tense standoff between the brothers, with Thanos looming over the defeated Hulk in the background, highlighting the high stakes of the confrontation.",
+    "hook": "Loki holds the Tesseract, daring Thanos to take it",
+    "category": "Visceral Action",
+    "characters": [
+      "Loki",
+      "Thanos",
+      "Hulk"
+    ],
+    "hero_frame_index": 2,
+    "visual_hook_score": 90,
+    "narrative_clarity_score": 85,
+    "stakes_score": 92,
+    "payoff_score": 88,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "1933.8_2130.6_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Guardians Debate Thanos' Next Move",
+    "description": "Inside a dimly lit spacecraft, Rocket Raccoon gestures while arguing with Star-Lord, who stands with a concerned expression. Gamora and Nebula observe the tense exchange as they discuss Thanos' likely destination and the safety of the Reality Stone.",
+    "hook": "Rocket argues with Star-Lord about Thanos' next move while Gamora watches",
+    "category": "Conversational",
+    "characters": [
+      "Rocket Raccoon",
+      "Star-Lord",
+      "Gamora",
+      "Nebula"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 85,
+    "narrative_clarity_score": 82,
+    "stakes_score": 88,
+    "payoff_score": 86,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "5605.4_5631.3_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Cap and Falcon react to explosion in city",
+    "description": "Captain America and Falcon look upward in shock as a massive explosion erupts between skyscrapers in a devastated cityscape, indicating a catastrophic event during the battle.",
+    "hook": "hey cap we got a situation here",
+    "category": "Visceral Action",
+    "characters": [
+      "Captain America",
+      "Falcon"
+    ],
+    "hero_frame_index": 4,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "7897.8_8038.9_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thanos confronts Thor in fiery aftermath",
+    "description": "Thanos stands silhouetted against a burning sky while Thor appears in a forest, followed by a wide shot of a battlefield with explosions and a lone figure walking through tall grass, and Rocket Raccoon observing from behind cover.",
+    "hook": "did you do it yes what did it cost what did you do where'd he go",
+    "category": "Visceral Action",
+    "characters": [
+      "Thanos",
+      "Thor",
+      "Rocket Raccoon"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 92,
+    "payoff_score": 84,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "560.0_740.0_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thanos Confronts Heroes in Ruined Realm",
+    "description": "Thanos sits amidst the wreckage of a battle, surrounded by fallen warriors and debris, establishing his dominance after a devastating victory. The scene cuts to emotional moments of loss and connection between characters, highlighting the high stakes of the conflict.",
+    "hook": "Thanos sits amidst battle wreckage, declaring detachment from material attachments.",
+    "category": "Visceral Action",
+    "characters": [
+      "Thanos",
+      "Vision",
+      "Scarlet Witch",
+      "Doctor Strange",
+      "Wanda Maximoff",
+      "Bruce Banner"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 90,
+    "narrative_clarity_score": 85,
+    "stakes_score": 92,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "3456.3_3524.8_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Captain America Challenges Thanos' Moral Dilemma",
+    "description": "Captain America stands resolutely in a modern office, confronting the weight of his past decisions while Vision and Scarlet Witch observe the tense standoff. The scene builds emotional stakes as Cap questions whether sacrificing lives is justified to defeat Thanos, referencing his own history of saving millions.",
+    "hook": "Canos threatens half the universe, one life cannot stand in the way of defeating him",
+    "category": "Dramatic Confrontation",
+    "characters": [
+      "Captain America",
+      "Vision",
+      "Scarlet Witch",
+      "Black Widow",
+      "War Machine"
+    ],
+    "hero_frame_index": 1,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "5153.8_5296.9_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Gamora Confronts Thanos on Titan's Ruins",
+    "description": "Gamora stands amidst the desolate, pillar-strewn ruins of Titan under a bruised twilight sky, her expression shifting from contemplation to shock as she looks upward. The camera cuts to Thanos in profile, his face etched with grim resolve, before returning to Gamora's horrified realization as she understands the sacrifice demanded by the Soul Stone.",
+    "hook": "You love nothing, no one... tears.",
+    "category": "Dramatic Confrontation",
+    "characters": [
+      "Gamora",
+      "Thanos"
+    ],
+    "hero_frame_index": 1,
+    "visual_hook_score": 90,
+    "narrative_clarity_score": 85,
+    "stakes_score": 92,
+    "payoff_score": 89,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "2286.5_2466.5_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Sister's Alive, Stone Demanded, Blade Stops",
+    "description": "A menacing figure with a horned helmet and a large, ornate weapon stands in a dark, industrial setting, his face contorted in rage. The scene cuts to a wet, empty street at night, then back to a close-up of a weapon being drawn, followed by a woman in armor looking down, and finally the first figure screaming aggressively.",
+    "hook": "The blade stopped me from facing is that even possible",
+    "category": "Visceral Action",
+    "characters": [
+      "Hela",
+      "Proxima Midnight"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 85,
+    "narrative_clarity_score": 82,
+    "stakes_score": 88,
+    "payoff_score": 86,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "8038.9_8071.9_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Wanda's Grief Over Vision's Fallen Body",
+    "description": "Wanda Maximoff kneels in a muddy jungle clearing, her face etched with anguish as she looks down at Vision's lifeless, armored form. The scene cuts to a close-up of a mud-covered face emerging from the earth, followed by Okoye's shocked expression, before shifting to Tony Stark's battered visage and finally his solitary stance against a fiery, apocalyptic backdrop.",
+    "hook": "Wanda's grief over Vision's death sets the stage for the final confrontation.",
+    "category": "Visceral Action",
+    "characters": [
+      "Wanda Maximoff",
+      "Vision",
+      "Okoye",
+      "Tony Stark"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 85,
+    "narrative_clarity_score": 82,
+    "stakes_score": 88,
+    "payoff_score": 86,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "3887.2_4067.7_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thanos Confronts Gamora Over Infinity War",
+    "description": "Thanos stands on stone steps facing Gamora in a dark, fiery landscape, holding the Infinity Gauntlet. He delivers a chilling monologue about his twisted salvation, while Gamora reacts with shock and disbelief to his justification for wiping out half the universe.",
+    "hook": "Thanos claims he saved the universe by killing half its population.",
+    "category": "Dramatic Confrontation",
+    "characters": [
+      "Thanos",
+      "Gamora"
+    ],
+    "hero_frame_index": 2,
+    "visual_hook_score": 90,
+    "narrative_clarity_score": 85,
+    "stakes_score": 92,
+    "payoff_score": 88,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "5371.2_5413.4_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thanos Confronts Hulk Amidst Ruins",
+    "description": "Thanos stands over a fallen Hulk in a desolate, snowy landscape, his expression shifting from shock to grim determination. The camera pulls back to reveal the vast, ruined environment as Thanos surveys the aftermath of their battle.",
+    "hook": "Thanos stares in disbelief at the fallen Hulk.",
+    "category": "Visceral Action",
+    "characters": [
+      "Thanos",
+      "Hulk"
+    ],
+    "hero_frame_index": 2,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "8098.9_8140.1_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Spider-Man disintegrates as Doctor Strange watches",
+    "description": "Spider-Man crumbles into dust while kneeling, his face filled with terror as Doctor Strange looks on helplessly. The scene captures the devastating moment of his disintegration against a fiery, apocalyptic backdrop.",
+    "hook": "I don't feel so good... I don't wanna go!",
+    "category": "Visceral Action",
+    "characters": [
+      "Doctor Strange",
+      "Spider-Man"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "3720.0_3900.0_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Iron Man and Spider-Man Confront Doctor Strange",
+    "description": "Iron Man confronts Doctor Strange while Spider-Man watches in a dimly lit, industrial setting. The tension escalates as they argue over the Time Stone and control of their spacecraft, with Spider-Man caught between the two powerful figures.",
+    "hook": "I'm Spider-Man, then this ship is self-correcting its course.",
+    "category": "Dramatic Confrontation",
+    "characters": [
+      "Iron Man",
+      "Doctor Strange",
+      "Spider-Man"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 85,
+    "narrative_clarity_score": 82,
+    "stakes_score": 88,
+    "payoff_score": 86,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "4456.5_4627.0_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thor confronts Eitri about the destroyed forge",
+    "description": "Thor stands in a dimly lit, debris-filled forge while Eitri, a dwarf with dreadlocks, examines a large metallic gauntlet. The scene reveals the aftermath of Thanos's attack on Asgard, with Thor demanding answers about the weapon's creation and the dwarf's survival.",
+    "hook": "Asgard was supposed to protect us",
+    "category": "Dramatic Confrontation",
+    "characters": [
+      "Thor",
+      "Eitri"
+    ],
+    "hero_frame_index": 4,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "2606.7_2661.1_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thanos offers Gamora the Soul Knife",
+    "description": "Thanos kneels before Gamora in a sunlit courtyard, presenting her with a ceremonial dagger adorned with red gems. Gamora stares intently at the weapon as Thanos explains its significance, creating a moment of quiet tension before the impending conflict.",
+    "hook": "Look pretty isn't it perfectly balanced as all things should be",
+    "category": "Dramatic Confrontation",
+    "characters": [
+      "Thanos",
+      "Gamora"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "3178.0_3202.3_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Gamora Confronts Star-Lord in Fiery Standoff",
+    "description": "Gamora stands resolutely as Star-Lord points his weapon at her, the scene charged with tension and emotional weight. The fiery background underscores the high stakes of their confrontation, highlighting the conflict between trust and betrayal.",
+    "hook": "Star-Lord aims his gun at Gamora, the tension palpable in their eyes.",
+    "category": "Dramatic Confrontation",
+    "characters": [
+      "Gamora",
+      "Star-Lord"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 87,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 88,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "3570.2_3632.0_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Doctor Strange Confronts Alien Threat Amidst Shattered Reality",
+    "description": "Doctor Strange, bloodied and surrounded by shattering energy shards, faces a grotesque alien adversary in a dark, chaotic environment. The alien, with pale, scarred skin and menacing posture, holds a weapon while Strange braces for impact, creating a tense standoff amidst the visual destruction.",
+    "hook": "Strange's bloodied face meets alien's menacing gaze through shattering energy shards",
+    "category": "Visceral Action",
+    "characters": [
+      "Doctor Strange",
+      "Alien Adversary"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "3252.9_3439.7_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Secretary Confrontation Over Accords and Earth's Fate",
+    "description": "A tense standoff unfolds in a high-tech facility as Captain America, Black Widow, and Falcon confront Secretary Ross, with Vision and Scarlet Witch observing in the background. The dialogue reveals deep ideological rifts over the Sokovia Accords while the world faces imminent catastrophe, escalating to a declaration of war.",
+    "hook": "The world's on fire and you think all is forgiven",
+    "category": "Dramatic Confrontation",
+    "characters": [
+      "Captain America",
+      "Black Widow",
+      "Falcon",
+      "Secretary Ross",
+      "Vision",
+      "Scarlet Witch"
+    ],
+    "hero_frame_index": 2,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "5084.7_5153.8_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thanos Confronts the Ancient One in Ruined Sanctum",
+    "description": "Thanos stands in a dark cave entrance as the Ancient One emerges from the shadows, her red cape glowing faintly against the gloom. The camera shifts to show her back as she faces him, with massive stone pillars framing the tense standoff under a stormy, crimson sky.",
+    "hook": "Thanos meets the Ancient One in a shadowy cave, demanding the Soul Stone's location.",
+    "category": "Dramatic Confrontation",
+    "characters": [
+      "Thanos",
+      "The Ancient One"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "7869.2_7897.8_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thanos Confronts Mysterious Figure in Red Mist",
+    "description": "Thanos stands in a surreal red mist, turning to face a distant figure within a floating pavilion structure. The scene builds tension through isolation and the imposing presence of the Mad Titan against an otherworldly backdrop.",
+    "hook": "The Mad Titan faces an unknown figure in a surreal red mist.",
+    "category": "Dramatic Confrontation",
+    "characters": [
+      "Thanos",
+      "Mysterious Figure"
+    ],
+    "hero_frame_index": 4,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 85,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "5296.9_5344.6_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thanos confronts Gamora over destiny and love",
+    "description": "Thanos stands with his back to Gamora before turning to face her, his expression shifting from contemplation to resolve as they discuss his ignored destiny and the nature of their relationship in a stormy, cosmic setting.",
+    "hook": "Thanos turns to Gamora: 'they're not for him this isn't love'",
+    "category": "Dramatic Confrontation",
+    "characters": [
+      "Thanos",
+      "Gamora"
+    ],
+    "hero_frame_index": 2,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "8071.9_8098.9_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Star-Lord Confronts Thanos Amidst Cosmic Ruins",
+    "description": "Star-Lord stands defiantly against Thanos in a desolate, fiery battlefield, debris swirling around them as the Titan looms over the wreckage. The camera shifts to emphasize the vast scale of destruction behind them, highlighting the isolation of the confrontation.",
+    "hook": "Star-Lord faces Thanos in a fiery, debris-filled wasteland.",
+    "category": "Visceral Action",
+    "characters": [
+      "Star-Lord",
+      "Thanos"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "8140.1_8249.1_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Iron Man's Final Moments Amidst Cosmic Destruction",
+    "description": "Tony Stark lies injured on a desolate battlefield as a massive explosion erupts behind him, debris flying through the air. The scene captures his desperate struggle for survival against overwhelming odds in the aftermath of a catastrophic event.",
+    "hook": "he did it what is this what the hell is happening oh god watching every satellite",
+    "category": "Visceral Action",
+    "characters": [
+      "Iron Man",
+      "Thanos"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 90,
+    "narrative_clarity_score": 85,
+    "stakes_score": 92,
+    "payoff_score": 88,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "2757.1_2785.7_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Star-Lord and Gamora's Tense Reunion",
+    "description": "In a dimly lit, purple-hued corridor, Star-Lord (Chris Pratt) covers Gamora's mouth with his gloved hand, his expression a mix of shock and urgency. The camera cuts to Gamora's face, revealing her pale skin and red eyes, as she looks at him with a complex, unreadable expression before they share a brief, intense kiss.",
+    "hook": "Star-Lord silences Gamora with a gloved hand before their emotional kiss.",
+    "category": "Dramatic Confrontation",
+    "characters": [
+      "Star-Lord",
+      "Gamora"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 85,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "5344.6_5371.2_nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+    "title": "Thanos Confronts Gamora in Rain",
+    "description": "Gamora stands in the pouring rain, her expression shifting from sorrow to resolve as she faces the towering figure of Thanos. The camera cuts to Thanos's stoic, unyielding face, establishing a tense, silent standoff between the two characters.",
+    "hook": "Gamora stares down Thanos in the pouring rain, a silent battle of wills.",
+    "category": "Dramatic Confrontation",
+    "characters": [
+      "Gamora",
+      "Thanos"
+    ],
+    "hero_frame_index": 0,
+    "visual_hook_score": 88,
+    "narrative_clarity_score": 85,
+    "stakes_score": 90,
+    "payoff_score": 87,
+    "is_logos_or_credits": false,
+    "is_filler_or_transition": false,
+    "_model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  }
+}
